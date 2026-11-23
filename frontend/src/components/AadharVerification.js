@@ -10,7 +10,7 @@ import { Upload, X, FileText, AlertCircle, CheckCircle2 } from 'lucide-react';
   const [error, setError] = useState(null);
   const [dragActive, setDragActive] = useState(false);
     
-  const handleDrag = useCallback((e) => {
+   const handleDrag = useCallback((e) => {
     e.preventDefault(); 
     e.stopPropagation();
     if (e.type === "dragenter" || e.type === "dragover") {
